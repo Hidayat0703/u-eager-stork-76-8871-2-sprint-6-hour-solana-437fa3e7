@@ -1,0 +1,874 @@
+{
+  "competition": "u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7",
+  "strategy": {
+    "minBuyers": 2,
+    "maxBuyers": 2,
+    "minRunup": 0,
+    "maxRunup": 1000000,
+    "minReserveSol": 1,
+    "minAge": 0,
+    "maxAge": 100,
+    "minTrades": 1,
+    "minFlowSol": -1000,
+    "flowSlots": 20,
+    "takeProfit": 1000,
+    "stopLoss": 1500,
+    "holdSlots": 8,
+    "trailBps": 0,
+    "trailArm": 1500,
+    "stakeSol": 0.2,
+    "includeCreator": true,
+    "requireFreshBuy": false,
+    "skipCreatorSales": true
+  },
+  "dataset": {
+    "sha256": "b661ceee26070f1f07eced009b43dda699e1e96d40a6724c7e72273b1e3715a9",
+    "events": 128058,
+    "mints": 1222,
+    "shards": [
+      50000,
+      50002,
+      28056
+    ],
+    "hours": 24
+  },
+  "grade_local": {
+    "driver": "process",
+    "node": "v26.13.1",
+    "no_transcript_bundle_yet": true,
+    "net_pnl_lamports": "98119821",
+    "fills": 290,
+    "distinct_mints": 145,
+    "round_trips": 145,
+    "win_rate": "0.144827586",
+    "max_drawdown": "0.009188900",
+    "rejected": 17,
+    "failed_txs": 9,
+    "constraints": {
+      "min_fills": 0,
+      "min_distinct_mints": 20,
+      "max_drawdown": "0.500000000",
+      "fills_ok": true,
+      "mints_ok": true,
+      "drawdown_ok": true,
+      "compliant": true,
+      "round_trips": {
+        "min_buy_lamports": "10000000",
+        "counted": 145,
+        "counted_mints": 145
+      }
+    },
+    "cost_sensitivity": {
+      "fee_multiplier": 2,
+      "net_pnl_lamports": "-73032786"
+    },
+    "interval": {
+      "level": "0.900000000",
+      "method": "bootstrap-tokens",
+      "resamples": 1000,
+      "seed": "13485761564451649950",
+      "low_lamports": "-156799145",
+      "high_lamports": "388873740"
+    },
+    "result_sha256": "70069725d5e0827b1799a3dcce1a5485d6eb9e772d3531150882d2cbbb27689d",
+    "action_log_sha256": "cce84b95a5b3a8c3cd49c697ee364f1608e263dc1d421c468acecfda493fcaa2",
+    "independent_runs": 2,
+    "byte_identical_action_logs": true,
+    "l1_reproduced": true,
+    "notes": [
+      "process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256"
+    ]
+  },
+  "pilots": [
+    {
+      "name": "sniper",
+      "net_pnl_lamports": "-464924311",
+      "fills": 844,
+      "distinct_mints": 352,
+      "max_drawdown": "0.050908664",
+      "compliant": true
+    },
+    {
+      "name": "reversion",
+      "net_pnl_lamports": "-4073096935",
+      "fills": 2327,
+      "distinct_mints": 198,
+      "max_drawdown": "0.501917531",
+      "compliant": false
+    },
+    {
+      "name": "momentum",
+      "net_pnl_lamports": "-9488891940",
+      "fills": 412,
+      "distinct_mints": 47,
+      "max_drawdown": "0.958702019",
+      "compliant": false
+    }
+  ],
+  "stress": {
+    "m": 20,
+    "seed_label": "makefun-stress/v1",
+    "runs": [
+      {
+        "index": 0,
+        "seed": "1473a7e183a364b5af4aedc81d03405c",
+        "status": "ok",
+        "net_pnl_lamports": "-83220655",
+        "wall_ms": 30129
+      },
+      {
+        "index": 1,
+        "seed": "524cefa85a35c0f82ebdf173b30bda31",
+        "status": "ok",
+        "net_pnl_lamports": "-164188957",
+        "wall_ms": 82692
+      },
+      {
+        "index": 2,
+        "seed": "a787397d370015719c477187d87c553a",
+        "status": "ok",
+        "net_pnl_lamports": "-32195180",
+        "wall_ms": 38140
+      },
+      {
+        "index": 3,
+        "seed": "f5bef52bf9d963f0eca731ed65f7dc8d",
+        "status": "ok",
+        "net_pnl_lamports": "-102244591",
+        "wall_ms": 101214
+      },
+      {
+        "index": 4,
+        "seed": "028521a54e01092e3337e80f63d67991",
+        "status": "ok",
+        "net_pnl_lamports": "-81697086",
+        "wall_ms": 27829
+      },
+      {
+        "index": 5,
+        "seed": "bc381f32ccc46a80990c9130882c42fa",
+        "status": "ok",
+        "net_pnl_lamports": "-276272025",
+        "wall_ms": 95883
+      },
+      {
+        "index": 6,
+        "seed": "e73fa1f3c27088bf6f798af0324cdcd9",
+        "status": "ok",
+        "net_pnl_lamports": "-202913011",
+        "wall_ms": 91893
+      },
+      {
+        "index": 7,
+        "seed": "fdf9b45fb6d6e2113cc28f3a7691a40a",
+        "status": "ok",
+        "net_pnl_lamports": "-177035631",
+        "wall_ms": 106142
+      },
+      {
+        "index": 8,
+        "seed": "5aa450feefe086a383a15354e6ab4a03",
+        "status": "ok",
+        "net_pnl_lamports": "-26411515",
+        "wall_ms": 82425
+      },
+      {
+        "index": 9,
+        "seed": "32a8876e733a291f246eb735c2961ffe",
+        "status": "ok",
+        "net_pnl_lamports": "1027001",
+        "wall_ms": 20643
+      },
+      {
+        "index": 10,
+        "seed": "105f89afd2d5280086880a5b0ee1a447",
+        "status": "ok",
+        "net_pnl_lamports": "-350282702",
+        "wall_ms": 89454
+      },
+      {
+        "index": 11,
+        "seed": "2ccda982d0aefce7f4f04caf603a50d0",
+        "status": "ok",
+        "net_pnl_lamports": "88746391",
+        "wall_ms": 25522
+      },
+      {
+        "index": 12,
+        "seed": "d57bd3c810f0756bdccc20a37def5acf",
+        "status": "ok",
+        "net_pnl_lamports": "-141413745",
+        "wall_ms": 33433
+      },
+      {
+        "index": 13,
+        "seed": "0080696dde197adc222e69342cbf3004",
+        "status": "ok",
+        "net_pnl_lamports": "-335065990",
+        "wall_ms": 90402
+      },
+      {
+        "index": 14,
+        "seed": "a3af7816d07993616db828b5d066f2d2",
+        "status": "ok",
+        "net_pnl_lamports": "47261218",
+        "wall_ms": 102895
+      },
+      {
+        "index": 15,
+        "seed": "f9abb1f3287cd1e450113bbfd4572318",
+        "status": "ok",
+        "net_pnl_lamports": "-225652408",
+        "wall_ms": 98104
+      },
+      {
+        "index": 16,
+        "seed": "c2389e087e6b1e6050e089b71d78ddf9",
+        "status": "ok",
+        "net_pnl_lamports": "-246640006",
+        "wall_ms": 80973
+      },
+      {
+        "index": 17,
+        "seed": "2abf880b16964735e629e63848393686",
+        "status": "ok",
+        "net_pnl_lamports": "27725706",
+        "wall_ms": 83385
+      },
+      {
+        "index": 18,
+        "seed": "473f84a366072cc0d4aed118c9ffb532",
+        "status": "ok",
+        "net_pnl_lamports": "-34871547",
+        "wall_ms": 42273
+      },
+      {
+        "index": 19,
+        "seed": "26ffa067d34252eb81b972866d533abf",
+        "status": "ok",
+        "net_pnl_lamports": "-93996013",
+        "wall_ms": 31433
+      }
+    ],
+    "median_lamports": "-102244591",
+    "p10_lamports": "-335065990",
+    "p90_lamports": "27725706",
+    "below_zero": 16,
+    "failed": 0,
+    "dev_rank": 20,
+    "warnings": [
+      "the dev score is above 90% of the rebuilt copies of the dev window",
+      "half or more of the rebuilt copies lost money"
+    ]
+  },
+  "concentration": {
+    "coins": 3,
+    "top_gain_lamports": "216505532",
+    "gains_lamports": "442290828",
+    "share_of_gains": 0.4895094320156239,
+    "net_without_top_lamports": "-118385711"
+  },
+  "quality_bar_met": true,
+  "sweeps": [
+    {
+      "stage": "probe",
+      "evaluated": 5,
+      "top_coverage_candidates": [
+        {
+          "settings": {
+            "minBuyers": 2,
+            "minReserveSol": 2
+          },
+          "net_pnl_sol": -0.166823958,
+          "coins": 93,
+          "six_hour_quarters": [
+            14,
+            17,
+            43,
+            19
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2
+          },
+          "net_pnl_sol": -0.198140322,
+          "coins": 146,
+          "six_hour_quarters": [
+            20,
+            29,
+            70,
+            27
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "minRunup": 500
+          },
+          "net_pnl_sol": -0.198140322,
+          "coins": 146,
+          "six_hour_quarters": [
+            20,
+            29,
+            70,
+            27
+          ]
+        }
+      ],
+      "thin_positive_rejected": []
+    },
+    {
+      "stage": "entry",
+      "evaluated": 90,
+      "top_coverage_candidates": [
+        {
+          "settings": {
+            "minBuyers": 2,
+            "maxBuyers": 2,
+            "minReserveSol": 2,
+            "minRunup": 0
+          },
+          "net_pnl_sol": -0.166823958,
+          "coins": 93,
+          "six_hour_quarters": [
+            14,
+            17,
+            43,
+            19
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "maxBuyers": 2,
+            "minReserveSol": 2,
+            "minRunup": 1000
+          },
+          "net_pnl_sol": -0.166823958,
+          "coins": 93,
+          "six_hour_quarters": [
+            14,
+            17,
+            43,
+            19
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "maxBuyers": 2,
+            "minReserveSol": 1,
+            "minRunup": 1000
+          },
+          "net_pnl_sol": -0.18654638,
+          "coins": 119,
+          "six_hour_quarters": [
+            17,
+            23,
+            53,
+            26
+          ]
+        }
+      ],
+      "thin_positive_rejected": []
+    },
+    {
+      "stage": "age",
+      "evaluated": 32,
+      "top_coverage_candidates": [
+        {
+          "settings": {
+            "minBuyers": 2,
+            "maxBuyers": 2,
+            "minAge": 0,
+            "maxAge": 20
+          },
+          "net_pnl_sol": -0.156111036,
+          "coins": 137,
+          "six_hour_quarters": [
+            20,
+            28,
+            64,
+            25
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "maxBuyers": 2,
+            "minAge": 0,
+            "maxAge": 50
+          },
+          "net_pnl_sol": -0.19708287,
+          "coins": 144,
+          "six_hour_quarters": [
+            20,
+            28,
+            69,
+            27
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "maxBuyers": 5,
+            "minAge": 10,
+            "maxAge": 20
+          },
+          "net_pnl_sol": -0.414150297,
+          "coins": 121,
+          "six_hour_quarters": [
+            22,
+            24,
+            46,
+            29
+          ]
+        }
+      ],
+      "thin_positive_rejected": [
+        {
+          "settings": {
+            "minBuyers": 2,
+            "maxBuyers": 2,
+            "minAge": 5,
+            "maxAge": 20
+          },
+          "net_pnl_sol": 0.035897939,
+          "coins": 22
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "maxBuyers": 2,
+            "minAge": 2,
+            "maxAge": 20
+          },
+          "net_pnl_sol": 0.027136726,
+          "coins": 37
+        }
+      ]
+    },
+    {
+      "stage": "exit",
+      "evaluated": 36,
+      "top_coverage_candidates": [
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 1000,
+            "stopLoss": 1500,
+            "holdSlots": 10
+          },
+          "net_pnl_sol": 0.018821112,
+          "coins": 146,
+          "six_hour_quarters": [
+            20,
+            29,
+            70,
+            27
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 2000,
+            "stopLoss": 1500,
+            "holdSlots": 10
+          },
+          "net_pnl_sol": -0.003839112,
+          "coins": 146,
+          "six_hour_quarters": [
+            20,
+            29,
+            70,
+            27
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 1000,
+            "stopLoss": 1500,
+            "holdSlots": 60
+          },
+          "net_pnl_sol": -0.015293327,
+          "coins": 146,
+          "six_hour_quarters": [
+            20,
+            29,
+            70,
+            27
+          ]
+        }
+      ],
+      "thin_positive_rejected": []
+    },
+    {
+      "stage": "features",
+      "evaluated": 16,
+      "top_coverage_candidates": [
+        {
+          "settings": {
+            "minBuyers": 2,
+            "includeCreator": true,
+            "requireFreshBuy": false,
+            "minTrades": 1,
+            "skipCreatorSales": true
+          },
+          "net_pnl_sol": -0.180224491,
+          "coins": 145,
+          "six_hour_quarters": [
+            20,
+            29,
+            69,
+            27
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "includeCreator": true,
+            "requireFreshBuy": true,
+            "minTrades": 1,
+            "skipCreatorSales": true
+          },
+          "net_pnl_sol": -0.180224491,
+          "coins": 145,
+          "six_hour_quarters": [
+            20,
+            29,
+            69,
+            27
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 1,
+            "includeCreator": false,
+            "requireFreshBuy": false,
+            "minTrades": 3,
+            "skipCreatorSales": true
+          },
+          "net_pnl_sol": -0.384785044,
+          "coins": 146,
+          "six_hour_quarters": [
+            26,
+            24,
+            62,
+            34
+          ]
+        }
+      ],
+      "thin_positive_rejected": [
+        {
+          "settings": {
+            "minBuyers": 1,
+            "includeCreator": true,
+            "requireFreshBuy": false,
+            "minTrades": 3,
+            "skipCreatorSales": true
+          },
+          "net_pnl_sol": 0.044380505,
+          "coins": 29
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "includeCreator": true,
+            "requireFreshBuy": false,
+            "minTrades": 3,
+            "skipCreatorSales": true
+          },
+          "net_pnl_sol": 0.044380505,
+          "coins": 29
+        }
+      ]
+    },
+    {
+      "stage": "fast-exit",
+      "evaluated": 24,
+      "top_coverage_candidates": [
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 2000,
+            "stopLoss": 800,
+            "holdSlots": 2
+          },
+          "net_pnl_sol": -0.010528886,
+          "coins": 146,
+          "six_hour_quarters": [
+            20,
+            29,
+            70,
+            27
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 4000,
+            "stopLoss": 800,
+            "holdSlots": 2
+          },
+          "net_pnl_sol": -0.010528886,
+          "coins": 146,
+          "six_hour_quarters": [
+            20,
+            29,
+            70,
+            27
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 300,
+            "stopLoss": 800,
+            "holdSlots": 2
+          },
+          "net_pnl_sol": -0.010532025,
+          "coins": 146,
+          "six_hour_quarters": [
+            20,
+            29,
+            70,
+            27
+          ]
+        }
+      ],
+      "thin_positive_rejected": []
+    },
+    {
+      "stage": "select-fast",
+      "evaluated": 24,
+      "top_coverage_candidates": [
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 1000,
+            "stopLoss": 1500,
+            "holdSlots": 10,
+            "skipCreatorSales": true,
+            "maxBuyers": 2,
+            "minRunup": 1000,
+            "maxRunup": 1000000
+          },
+          "net_pnl_sol": 0.054096375,
+          "coins": 118,
+          "six_hour_quarters": [
+            17,
+            23,
+            52,
+            26
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 1000,
+            "stopLoss": 1500,
+            "holdSlots": 10,
+            "skipCreatorSales": true,
+            "maxBuyers": 2,
+            "minRunup": 0,
+            "maxRunup": 1000000
+          },
+          "net_pnl_sol": 0.036736943,
+          "coins": 145,
+          "six_hour_quarters": [
+            20,
+            29,
+            69,
+            27
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 1,
+            "takeProfit": 1000,
+            "stopLoss": 1500,
+            "holdSlots": 10,
+            "skipCreatorSales": true,
+            "maxBuyers": 2,
+            "minRunup": 2000,
+            "maxRunup": 1000000
+          },
+          "net_pnl_sol": -0.020216782,
+          "coins": 98,
+          "six_hour_quarters": [
+            13,
+            17,
+            51,
+            17
+          ]
+        }
+      ],
+      "thin_positive_rejected": [
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 1000,
+            "stopLoss": 1500,
+            "holdSlots": 10,
+            "skipCreatorSales": true,
+            "maxBuyers": 2,
+            "minRunup": 2000,
+            "maxRunup": 1000000
+          },
+          "net_pnl_sol": 0.107174306,
+          "coins": 70
+        }
+      ]
+    },
+    {
+      "stage": "flow-trail",
+      "evaluated": 33,
+      "top_coverage_candidates": [
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 1000,
+            "stopLoss": 1500,
+            "holdSlots": 8,
+            "skipCreatorSales": true
+          },
+          "net_pnl_sol": 0.098119821,
+          "coins": 145,
+          "six_hour_quarters": [
+            20,
+            29,
+            69,
+            27
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 1000,
+            "stopLoss": 1500,
+            "holdSlots": 10,
+            "skipCreatorSales": true,
+            "minFlowSol": 1.5,
+            "flowSlots": 3
+          },
+          "net_pnl_sol": 0.094276147,
+          "coins": 105,
+          "six_hour_quarters": [
+            17,
+            22,
+            43,
+            23
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 1000,
+            "stopLoss": 2000,
+            "holdSlots": 8,
+            "skipCreatorSales": true
+          },
+          "net_pnl_sol": 0.088120052,
+          "coins": 145,
+          "six_hour_quarters": [
+            20,
+            29,
+            69,
+            27
+          ]
+        }
+      ],
+      "thin_positive_rejected": [
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 1000,
+            "stopLoss": 1500,
+            "holdSlots": 10,
+            "skipCreatorSales": true,
+            "minFlowSol": 2.5,
+            "flowSlots": 3
+          },
+          "net_pnl_sol": 0.131813981,
+          "coins": 68
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 1000,
+            "stopLoss": 1500,
+            "holdSlots": 10,
+            "skipCreatorSales": true,
+            "minFlowSol": 2.5,
+            "flowSlots": 10
+          },
+          "net_pnl_sol": 0.114237589,
+          "coins": 71
+        }
+      ]
+    },
+    {
+      "stage": "stake",
+      "evaluated": 7,
+      "top_coverage_candidates": [
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 1000,
+            "stopLoss": 1500,
+            "holdSlots": 10,
+            "skipCreatorSales": true,
+            "stakeSol": 0.5
+          },
+          "net_pnl_sol": 0.048221457,
+          "coins": 145,
+          "six_hour_quarters": [
+            20,
+            29,
+            69,
+            27
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 1000,
+            "stopLoss": 1500,
+            "holdSlots": 10,
+            "skipCreatorSales": true,
+            "stakeSol": 0.2
+          },
+          "net_pnl_sol": 0.036736943,
+          "coins": 145,
+          "six_hour_quarters": [
+            20,
+            29,
+            69,
+            27
+          ]
+        },
+        {
+          "settings": {
+            "minBuyers": 2,
+            "takeProfit": 1000,
+            "stopLoss": 1500,
+            "holdSlots": 10,
+            "skipCreatorSales": true,
+            "stakeSol": 0.1
+          },
+          "net_pnl_sol": 0.023655544,
+          "coins": 145,
+          "six_hour_quarters": [
+            20,
+            29,
+            69,
+            27
+          ]
+        }
+      ],
+      "thin_positive_rejected": []
+    }
+  ]
+}
